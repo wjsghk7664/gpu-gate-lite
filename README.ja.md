@@ -34,12 +34,15 @@ GATE1_FAIL: GPU1 power.limit 160.0W < default_limit 300.0W (TDP capped)
 - **ハードウェアスロットル 4 項目**：`sw_power_cap`、`hw_slowdown`、`hw_thermal_slowdown`、`hw_power_brake_slowdown` のアクティブ状態を検査（現行 `clocks_event_reasons`・旧 `clocks_throttle_reasons` 両対応）。
 - **PCIe ライザー/スロット劣化**：アクティブレーン幅が最大レーン幅を下回る場合に不合格。
 
-## フル版：`GPU-Gate Pro`（個人 `$5` / チーム `$19`）
+## フル版・オールインワンバンドル（`GPU-Gate Pro` `$5` / `Complete Bundle` `$7`）
 
-`gpu-gate-lite` は MIT ライセンスの無料ツールです。クラウド GPU を頻繁に利用し、実測帯域プローブや Vast.ai フリート自動化まで必要な場合はフル版（買い切り・永久ライセンス）をご利用ください：
+`gpu-gate-lite` は MIT ライセンスの無料ツールです。クラウド GPU を頻繁に利用したり、ローカル Linux AI サーバーを運用したりする方で、実測帯域プローブ・フリート自動化・運用デプロイキットまで一式必要な場合はフル版（買い切り・永久ライセンス）をご利用ください：
 
-- **[GPU-Gate Pro — 個人ライセンス (`$5`)](https://buy.polar.sh/polar_cl_PHRjTEZ7kzDGUW3drDxPa5TruY4CT1u0aFP4V2S1VhT)**
-- **[GPU-Gate Pro — チームライセンス・最大 5 席 (`$19`)](https://buy.polar.sh/polar_cl_Lv1dVMizH9oeJRaeJNu7qhXqxthQy79JpU07u0WumlP)**
+- **[Complete Local-AI Server Bundle — 個人ライセンス (`$7`・一番お得)](https://buy.polar.sh/polar_cl_heMQBNNvYCehHSRxexo3MEbbeOpRAwTxbMycj3KZCVO)** — **`GPU-Gate Pro`** + **`Local-LLM Ops Kit`**（VRAM/KV/Roofline CLI、`systemd` セキュリティテンプレート、ヘルスチェック、オフライン配備スクリプト）をすべて収録
+- **[Complete Local-AI Server Bundle — チームライセンス・最大 5 席 (`$19`)](https://buy.polar.sh/polar_cl_sXGodDgUJpWKKcZSiFctiWlERz7uBev91mabE3hshlr)**
+- **[GPU-Gate Pro 単体 — 個人 (`$5`)](https://buy.polar.sh/polar_cl_PHRjTEZ7kzDGUW3drDxPa5TruY4CT1u0aFP4V2S1VhT)** · **[チーム 5 席 (`$19`)](https://buy.polar.sh/polar_cl_Lv1dVMizH9oeJRaeJNu7qhXqxthQy79JpU07u0WumlP)**
+- **[Local-LLM Ops Kit 単体 — 個人 (`$5`)](https://buy.polar.sh/polar_cl_n5QW1tYVVbAvRNQeS3FZCcVgZ17Jsy57aOvRp0rrV0o)** · **[チーム 5 席 (`$15`)](https://buy.polar.sh/polar_cl_zpn1WOr3en7ip9ssKVysf4kMOkWHjIM02GYNP0JwzA4)**
+- **無料コンパニオンツール & 技術記事**：**[Web GPU Roofline & VRAM 計算機](https://wjsghk7664.github.io/gpu-roofline-calc/)** · **[Medium 英語記事：The Hidden Cloud GPU Tax](https://medium.com/@karwin7664/the-hidden-cloud-gpu-tax-power-caps-deverified-hosts-and-why-i-never-rent-without-a-5-second-b85826b78391)**
 
 | 機能 | `gpu-gate-lite`（無料・MIT） | `GPU-Gate Pro`（`$5`） |
 |---|---|---|
