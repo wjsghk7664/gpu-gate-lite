@@ -34,12 +34,15 @@ GATE1_FAIL: GPU1 power.limit 160.0W < default_limit 300.0W (TDP capped)
 - **4 项硬件降频标志**：检查 `sw_power_cap`、`hw_slowdown`、`hw_thermal_slowdown`、`hw_power_brake_slowdown`（同时兼容新版 `clocks_event_reasons` 与旧版 `clocks_throttle_reasons`）。
 - **PCIe 通道降级**：当前活动通道宽度低于最大通道宽度时判定失败。
 
-## 完整版：`GPU-Gate Pro`（个人 `$5` / 团队 `$19`）
+## 完整版与全套组合包（`GPU-Gate Pro` `$5` / `Complete Bundle` `$7`）
 
-`gpu-gate-lite` 采用 MIT 协议完全免费。如果你频繁租用云端 GPU，需要实测带宽探针与 Vast.ai 车队自动化工具，可获取完整版（一次性买断，永久授权）：
+`gpu-gate-lite` 采用 MIT 协议完全免费。如果你频繁租用云端 GPU 或运维本地 Linux AI 服务器，需要实测带宽探针、车队自动化与部署运维套件，可获取完整版（一次性买断，永久授权）：
 
-- **[获取 GPU-Gate Pro — 个人授权 (`$5`)](https://buy.polar.sh/polar_cl_PHRjTEZ7kzDGUW3drDxPa5TruY4CT1u0aFP4V2S1VhT)**
-- **[获取 GPU-Gate Pro — 团队授权，最多 5 席 (`$19`)](https://buy.polar.sh/polar_cl_Lv1dVMizH9oeJRaeJNu7qhXqxthQy79JpU07u0WumlP)**
+- **[获取 Complete Local-AI Server Bundle — 个人授权 (`$7`, 最超值)](https://buy.polar.sh/polar_cl_heMQBNNvYCehHSRxexo3MEbbeOpRAwTxbMycj3KZCVO)** — 完整包含 **`GPU-Gate Pro`** + **`Local-LLM Ops Kit`**（VRAM/KV/Roofline CLI、`systemd` 加固模板、健康检查与离线部署脚本）
+- **[获取 Complete Local-AI Server Bundle — 团队授权，最多 5 席 (`$19`)](https://buy.polar.sh/polar_cl_sXGodDgUJpWKKcZSiFctiWlERz7uBev91mabE3hshlr)**
+- **[单独获取 GPU-Gate Pro — 个人 (`$5`)](https://buy.polar.sh/polar_cl_PHRjTEZ7kzDGUW3drDxPa5TruY4CT1u0aFP4V2S1VhT)** · **[团队 5 席 (`$19`)](https://buy.polar.sh/polar_cl_Lv1dVMizH9oeJRaeJNu7qhXqxthQy79JpU07u0WumlP)**
+- **[单独获取 Local-LLM Ops Kit — 个人 (`$5`)](https://buy.polar.sh/polar_cl_n5QW1tYVVbAvRNQeS3FZCcVgZ17Jsy57aOvRp0rrV0o)** · **[团队 5 席 (`$15`)](https://buy.polar.sh/polar_cl_zpn1WOr3en7ip9ssKVysf4kMOkWHjIM02GYNP0JwzA4)**
+- **免费配套工具与深度文章**：**[在线 GPU Roofline 与显存计算器](https://wjsghk7664.github.io/gpu-roofline-calc/)** · **[Medium 英文技术文章：The Hidden Cloud GPU Tax](https://medium.com/@karwin7664/the-hidden-cloud-gpu-tax-power-caps-deverified-hosts-and-why-i-never-rent-without-a-5-second-b85826b78391)**
 
 | 功能 | `gpu-gate-lite`（免费，MIT） | `GPU-Gate Pro`（`$5`） |
 |---|---|---|
