@@ -34,12 +34,15 @@ Exit code `10` immediately flags the silently power-capped GPU before you start 
 - **Active hardware throttles**: Fails on active `sw_power_cap`, `hw_slowdown`, `hw_thermal_slowdown`, or `hw_power_brake_slowdown` (supports both modern `clocks_event_reasons` and legacy `clocks_throttle_reasons`).
 - **Degraded PCIe risers**: Fails if active lane width drops below reported max lane width.
 
-## Full Version: `GPU-Gate Pro` (`$5` Individual / `$19` Team)
+## Full Version & Complete Bundle (`GPU-Gate Pro` `$5` / `Complete Bundle` `$7`)
 
-`gpu-gate-lite` is free and MIT-licensed. If you rent cloud GPUs frequently and want the full zero-dependency toolkit (one-time purchase, perpetual license):
+`gpu-gate-lite` is free and MIT-licensed. If you rent cloud GPUs or run local Linux AI servers and want the full zero-dependency toolkits (one-time purchase, perpetual license):
 
-- **[Get GPU-Gate Pro — Individual License (`$5`)](https://buy.polar.sh/polar_cl_PHRjTEZ7kzDGUW3drDxPa5TruY4CT1u0aFP4V2S1VhT)**
-- **[Get GPU-Gate Pro — Team License, up to 5 seats (`$19`)](https://buy.polar.sh/polar_cl_Lv1dVMizH9oeJRaeJNu7qhXqxthQy79JpU07u0WumlP)**
+- **[Get Complete Local-AI Server Bundle — Individual (`$7`, Best Value)](https://buy.polar.sh/polar_cl_heMQBNNvYCehHSRxexo3MEbbeOpRAwTxbMycj3KZCVO)** — includes **`GPU-Gate Pro`** + **`Local-LLM Ops Kit`** (VRAM/KV/Roofline CLI, `systemd` hardening, healthchecks, offline air-gapped deploy scripts)
+- **[Get Complete Local-AI Server Bundle — Team, up to 5 seats (`$19`)](https://buy.polar.sh/polar_cl_sXGodDgUJpWKKcZSiFctiWlERz7uBev91mabE3hshlr)**
+- **[Get GPU-Gate Pro Only — Individual (`$5`)](https://buy.polar.sh/polar_cl_PHRjTEZ7kzDGUW3drDxPa5TruY4CT1u0aFP4V2S1VhT)** · **[Team, 5 seats (`$19`)](https://buy.polar.sh/polar_cl_Lv1dVMizH9oeJRaeJNu7qhXqxthQy79JpU07u0WumlP)**
+- **[Get Local-LLM Ops Kit Only — Individual (`$5`)](https://buy.polar.sh/polar_cl_n5QW1tYVVbAvRNQeS3FZCcVgZ17Jsy57aOvRp0rrV0o)** · **[Team, 5 seats (`$15`)](https://buy.polar.sh/polar_cl_zpn1WOr3en7ip9ssKVysf4kMOkWHjIM02GYNP0JwzA4)**
+- **Free Companion Tools & Deep Dive**: **[Web GPU Roofline & VRAM Calculator](https://wjsghk7664.github.io/gpu-roofline-calc/)** · **[Medium Technical Essay: The Hidden Cloud GPU Tax](https://medium.com/@karwin7664/the-hidden-cloud-gpu-tax-power-caps-deverified-hosts-and-why-i-never-rent-without-a-5-second-b85826b78391)**
 
 | Capability | `gpu-gate-lite` (Free, MIT) | `GPU-Gate Pro` (`$5`) |
 |---|---|---|
